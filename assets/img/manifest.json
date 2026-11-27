@@ -1,0 +1,211 @@
+{
+  "images": [
+    {
+      "src": "assets/img/building-01.jpg",
+      "thumb": "assets/img/thumbs/building-01.jpg",
+      "source": "Building view-01.jpg.jpeg",
+      "category": "buildings",
+      "caption": "Building View",
+      "width": 1600,
+      "height": 900,
+      "bytes": 315179,
+      "thumb_bytes": 81102
+    },
+    {
+      "src": "assets/img/building-02.jpg",
+      "thumb": "assets/img/thumbs/building-02.jpg",
+      "source": "Building view-02.jpg.jpeg",
+      "category": "buildings",
+      "caption": "Building View",
+      "width": 1600,
+      "height": 900,
+      "bytes": 362902,
+      "thumb_bytes": 89887
+    },
+    {
+      "src": "assets/img/park-entry-01.jpg",
+      "thumb": "assets/img/thumbs/park-entry-01.jpg",
+      "source": "Park entry view-01.jpg.jpeg",
+      "category": "park",
+      "caption": "Park Entry",
+      "width": 1600,
+      "height": 900,
+      "bytes": 342338,
+      "thumb_bytes": 84754
+    },
+    {
+      "src": "assets/img/park-entry-02.jpg",
+      "thumb": "assets/img/thumbs/park-entry-02.jpg",
+      "source": "Park entry view-02.jpg.jpeg",
+      "category": "park",
+      "caption": "Park Entry",
+      "width": 1600,
+      "height": 900,
+      "bytes": 347046,
+      "thumb_bytes": 85923
+    },
+    {
+      "src": "assets/img/park-01.jpg",
+      "thumb": "assets/img/thumbs/park-01.jpg",
+      "source": "Park view-01.jpg.jpeg",
+      "category": "park",
+      "caption": "Park View",
+      "width": 1600,
+      "height": 900,
+      "bytes": 436788,
+      "thumb_bytes": 97948
+    },
+    {
+      "src": "assets/img/park-02.jpg",
+      "thumb": "assets/img/thumbs/park-02.jpg",
+      "source": "park view -02.png",
+      "category": "park",
+      "caption": "Park View",
+      "width": 1600,
+      "height": 900,
+      "bytes": 411511,
+      "thumb_bytes": 106720
+    },
+    {
+      "src": "assets/img/park-03.jpg",
+      "thumb": "assets/img/thumbs/park-03.jpg",
+      "source": "Park view -03.jpg.jpeg",
+      "category": "park",
+      "caption": "Park View",
+      "width": 1600,
+      "height": 900,
+      "bytes": 346938,
+      "thumb_bytes": 88437
+    },
+    {
+      "src": "assets/img/park-04.jpg",
+      "thumb": "assets/img/thumbs/park-04.jpg",
+      "source": "Park view -04.jpg.jpeg",
+      "category": "park",
+      "caption": "Park View",
+      "width": 1600,
+      "height": 900,
+      "bytes": 381828,
+      "thumb_bytes": 92355
+    },
+    {
+      "src": "assets/img/park-05.jpg",
+      "thumb": "assets/img/thumbs/park-05.jpg",
+      "source": "Park view -05.jpg.jpeg",
+      "category": "park",
+      "caption": "Park View",
+      "width": 1600,
+      "height": 900,
+      "bytes": 315342,
+      "thumb_bytes": 82642
+    },
+    {
+      "src": "assets/img/site-01.jpg",
+      "thumb": "assets/img/thumbs/site-01.jpg",
+      "source": "WhatsApp Image 2026-09-17 at 3.16.31 PM.jpeg",
+      "category": "site",
+      "caption": "Site Photograph",
+      "width": 1600,
+      "height": 893,
+      "bytes": 292628,
+      "thumb_bytes": 72487
+    },
+    {
+      "src": "assets/img/site-02.jpg",
+      "thumb": "assets/img/thumbs/site-02.jpg",
+      "source": "WhatsApp Image 2026-09-17 at 3.16.31 PM (1).jpeg",
+      "category": "site",
+      "caption": "Site Photograph",
+      "width": 1600,
+      "height": 893,
+      "bytes": 307205,
+      "thumb_bytes": 78552
+    },
+    {
+      "src": "assets/img/site-03.jpg",
+      "thumb": "assets/img/thumbs/site-03.jpg",
+      "source": "WhatsApp Image 2026-09-17 at 3.16.31 PM (2).jpeg",
+      "category": "site",
+      "caption": "Site Photograph",
+      "width": 1600,
+      "height": 893,
+      "bytes": 393431,
+      "thumb_bytes": 92717
+    },
+    {
+      "src": "assets/img/site-04.jpg",
+      "thumb": "assets/img/thumbs/site-04.jpg",
+      "source": "WhatsApp Image 2026-09-17 at 3.16.31 PM (3).jpeg",
+      "category": "site",
+      "caption": "Site Photograph",
+      "width": 1600,
+      "height": 893,
+      "bytes": 413636,
+      "thumb_bytes": 94537
+    },
+    {
+      "src": "assets/img/site-05.jpg",
+      "thumb": "assets/img/thumbs/site-05.jpg",
+      "source": "WhatsApp Image 2026-09-17 at 3.16.31 PM (4).jpeg",
+      "category": "site",
+      "caption": "Site Photograph",
+      "width": 1600,
+      "height": 893,
+      "bytes": 415721,
+      "thumb_bytes": 94564
+    },
+    {
+      "src": "assets/img/site-06.jpg",
+      "thumb": "assets/img/thumbs/site-06.jpg",
+      "source": "WhatsApp Image 2026-09-17 at 3.16.31 PM (5).jpeg",
+      "category": "site",
+      "caption": "Site Photograph",
+      "width": 1600,
+      "height": 893,
+      "bytes": 324472,
+      "thumb_bytes": 79427
+    }
+  ],
+  "videos": [
+    {
+      "src": "assets/img/project-video-01.mp4",
+      "poster": "assets/img/thumbs/project-video-01-poster.jpg",
+      "source": "WhatsApp Video 2026-09-17 at 3.16.31 PM.mp4",
+      "category": "videos",
+      "caption": "Project Video",
+      "bytes": 1647858,
+      "poster_bytes": 46413
+    },
+    {
+      "src": "assets/img/project-video-02.mp4",
+      "poster": "assets/img/thumbs/project-video-02-poster.jpg",
+      "source": "WhatsApp Video 2026-09-17 at 3.16.31 PM (1).mp4",
+      "category": "videos",
+      "caption": "Project Video",
+      "bytes": 294482,
+      "poster_bytes": 57232
+    }
+  ],
+  "logo": {
+    "src": "assets/img/logo.png",
+    "source": "source-media/logo.png",
+    "width": 256,
+    "height": 256,
+    "bytes": 55151
+  },
+  "skipped": [],
+  "hero": {
+    "src": "assets/img/hero.jpg",
+    "source": "park view -02.png",
+    "width": 2400,
+    "height": 1351,
+    "bytes": 763462
+  },
+  "featured": {
+    "src": "assets/img/featured.jpg",
+    "source": "Building view-01.jpg.jpeg",
+    "width": 1600,
+    "height": 900,
+    "bytes": 315179
+  }
+}
