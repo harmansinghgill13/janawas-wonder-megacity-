@@ -1,9 +1,7 @@
 # Wonder Megacity (Phase 2) — Pre-Publish Checklist
 
-**Status: NOT READY TO PUBLISH.** The site is complete and functional, but the items
-below are marked as clearly-labelled placeholders because the information has not been
-supplied or verified yet. Each one is a deliberate, visible placeholder — never invented
-content.
+**Status: LIVE AT JANAWAS.CO.IN.** The site is complete and functional. The
+remaining items are yours to write.
 
 ---
 

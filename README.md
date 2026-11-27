@@ -10,11 +10,8 @@ works. Upload the folder to any static host and it works.
 
 ## Status
 
-> **The site is complete and functional, but not ready to publish.**
-> Every piece of official project information that has not been supplied is shown as a
-> clearly-labelled placeholder (`[OFFICIAL RERA NUMBER]`, `[FACILITY 1]`, …) rather than
-> invented. See **[LAUNCH-CHECKLIST.md](LAUNCH-CHECKLIST.md)** for the complete list of
-> what must be filled in before launch.
+> **The site is complete and live at janawas.co.in.**
+> The supplied official information is in. You will write the remaining items.
 
 ---
 
